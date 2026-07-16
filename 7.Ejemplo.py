@@ -1,9 +1,7 @@
-# =========================================================
-# CASO 2 - SISTEMA DE VENTAS PARA UNA TIENDA
-# =========================================================
 
-productos = []   # cada producto: [codigo, nombre, precio, cantidad]
-ventas_del_dia = []  # cada venta: [nombre_producto, cantidad, total]
+
+productos = []   
+ventas_del_dia = []  
 
 total_vendido_dia = 0
 
@@ -45,7 +43,7 @@ def realizar_venta():
         return
 
     total = producto[2] * cantidad_pedida
-    producto[3] -= cantidad_pedida  # actualiza existencias
+    producto[3] -= cantidad_pedida  
 
     ventas_del_dia.append([producto[1], cantidad_pedida, total])
     total_vendido_dia += total
@@ -96,12 +94,7 @@ def resumen_del_dia():
         print("TOTAL VENDIDO: $", round(total_vendido_dia, 2))
     print()
 
-
-# =========================================================
-# MENU PRINCIPAL
-# =========================================================
 opcion = 0
-
 while opcion != 6:
     print("===================================")
     print("   SISTEMA DE VENTAS - TIENDA")

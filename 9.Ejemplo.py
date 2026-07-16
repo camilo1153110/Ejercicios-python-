@@ -1,10 +1,6 @@
-# =========================================================
-# CASO 4 - SISTEMA DE CONTROL ACADEMICO
-# =========================================================
-
-estudiantes = []  # cada estudiante: [nombre, [notas], promedio]
 
 
+estudiantes = []  
 
 def pedir_nota(numero):
     nota = float(input(f"Nota {numero}: "))
@@ -90,10 +86,6 @@ def buscar_estudiante():
 
     print("Estudiante no encontrado.\n")
 
-
-# =========================================================
-# MENU PRINCIPAL
-# =========================================================
 opcion = 0
 
 while opcion != 5:

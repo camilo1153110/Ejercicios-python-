@@ -10,7 +10,7 @@ def registrar_contacto():
     registros.append(registro)
     print("Registro exitoso.")
 
-def mostrar_contactos():
+def mostrar_contactos():      
     print("\n--- LISTA DE CONTACTOS ---")
     if len(registros) == 0:
         print("No hay contactos registrados.")

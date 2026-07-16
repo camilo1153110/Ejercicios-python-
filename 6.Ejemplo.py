@@ -1,5 +1,4 @@
 
-
 libros = []       
 estudiantes = []  
 prestamos = []     
@@ -106,12 +105,7 @@ def consultar_prestamos_activos():
             print(f"{nombre} tiene prestado: {prestamo[1]}")
     print()
 
-
-# =========================================================
-# MENU PRINCIPAL
-# =========================================================
 opcion = 0
-
 while opcion != 7:
     print("===================================")
     print("   BIBLIOTECA - MENU PRINCIPAL")

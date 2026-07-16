@@ -1,12 +1,7 @@
-# =========================================================
-# CASO 5 - SISTEMA DE GESTION DE CITAS MEDICAS
-# =========================================================
 
-pacientes = []  # cada paciente: [nombre, documento]
-citas = []      # cada cita: [documento_paciente, hora, motivo]
-
+pacientes = []  
+citas = []      
 horarios_disponibles = ["08:00", "09:00", "10:00", "11:00", "14:00", "15:00", "16:00"]
-
 
 def registrar_paciente():
     print("\n--- REGISTRAR PACIENTE ---")
@@ -71,7 +66,6 @@ def programar_cita():
     citas.append([documento, hora, motivo])
     print(f"\nCita programada para {paciente[0]} a las {hora}.\n")
 
-
 def cancelar_cita():
     print("\n--- CANCELAR CITA ---")
     documento = input("Documento del paciente: ")
@@ -85,7 +79,6 @@ def cancelar_cita():
 
     print("No se encontro esa cita.\n")
 
-
 def ver_agenda_diaria():
     print("\n--- AGENDA DEL DIA ---")
     if len(citas) == 0:
@@ -97,11 +90,7 @@ def ver_agenda_diaria():
             nombre = paciente[0] if paciente else "Desconocido"
             print(f"{cita[1]} - {nombre} - Motivo: {cita[2]}")
     print()
-
-
-# =========================================================
-# MENU PRINCIPAL
-# =========================================================
+    
 opcion = 0
 
 while opcion != 6:
